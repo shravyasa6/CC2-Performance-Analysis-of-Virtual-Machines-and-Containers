@@ -5,8 +5,6 @@ This project explores the performance differences between Virtual Machines (VMs)
 
 The study focuses on CPU, memory, disk, network, API performance, startup time, and scalability.
 
-> **Project note:** This repository is organized using reference materials from [Shrushti's CC2 repository](https://github.com/shettisrushti09-sketch/CC2-Performance-Analysis-of-Virtual-Machines-and-Containers). The source code, benchmark data, and screenshots are credited to the original project. The benchmark results have not been independently reproduced in this repository.
-
 ## Objectives
 - Understand virtualization and containerization.
 - Study Docker-based application deployment.
